@@ -68,10 +68,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Czw96/antd-number-input.git"
+    "url": "git+https://github.com/29dev-code/antd-number-input.git"
   },
   "bugs": {
-    "url": "https://github.com/Czw96/antd-number-input/issues"
+    "url": "https://github.com/29dev-code/antd-number-input/issues"
   },
-  "homepage": "https://github.com/Czw96/antd-number-input#readme"
+  "homepage": "https://github.com/29dev-code/antd-number-input#readme"
 }
