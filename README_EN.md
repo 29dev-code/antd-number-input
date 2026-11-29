@@ -6,11 +6,11 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/antd-number-input"><img src="https://img.shields.io/npm/v/antd-number-input" alt="npm version" /></a>
   <a href="https://www.npmjs.com/package/antd-number-input"><img src="https://img.shields.io/npm/dm/antd-number-input" alt="npm downloads" /></a>
-  <a href="https://github.com/Czw96/antd-number-input/blob/master/LICENSE"><img src="https://img.shields.io/npm/l/antd-number-input" alt="license" /></a>
-  <a href="https://github.com/Czw96/antd-number-input"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs Welcome" /></a>
+  <a href="https://github.com/29dev-code/antd-number-input/blob/master/LICENSE"><img src="https://img.shields.io/npm/l/antd-number-input" alt="license" /></a>
+  <a href="https://github.com/29dev-code/antd-number-input"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs Welcome" /></a>
 </p>
 
-[中文](https://github.com/Czw96/antd-number-input/blob/master/README.md) | English
+[中文](https://github.com/29dev-code/antd-number-input/blob/master/README.md) | English
 
 ---
 
@@ -95,7 +95,7 @@ function App() {
 ## Development
 
 ```bash
-git clone https://github.com/Czw96/antd-number-input.git
+git clone https://github.com/29dev-code/antd-number-input.git
 cd antd-number-input
 npm install
 
@@ -105,4 +105,4 @@ npm run build  # production build
 
 ## License
 
-MIT © Czw96
+MIT © 29dev
